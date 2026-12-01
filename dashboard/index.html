@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Token Radar — protocols with no token yet</title>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <p class="kicker">TOKEN RADAR · FROZEN SNAPSHOT 14 NOV 2026</p>
+    <h1>Protocols with no token yet, ranked by what a launch could be worth</h1>
+    <p class="sub">Every row records no token in the DefiLlama snapshot. Implied value is this radar's model — TVL × a category multiple × growth × age — never a prediction that a token will launch. No live data: the snapshot is frozen.</p>
+  </div>
+</header>
+<main class="wrap">
+  <section id="stats" class="stats" aria-label="Board statistics"></section>
+  <section class="controls" aria-label="Board controls">
+    <input id="q" type="search" placeholder="Search name or slug…" aria-label="Search">
+    <select id="cat" aria-label="Category filter"></select>
+    <select id="sort" aria-label="Sort board">
+      <option value="implied">Sort: implied value</option>
+      <option value="tvl">Sort: TVL</option>
+      <option value="risk">Sort: risk (low first)</option>
+      <option value="age">Sort: age (oldest first)</option>
+    </select>
+    <label class="chk"><input id="wl" type="checkbox"> Watchlist only</label>
+    <label class="chk"><input id="lowrisk" type="checkbox"> Low risk only</label>
+  </section>
+  <section id="board-wrap">
+    <table id="board">
+      <thead><tr>
+        <th>#</th><th>Protocol</th><th>Category</th><th>Chains</th>
+        <th class="num">TVL</th><th class="num">7d</th><th class="num">Implied value</th><th>Risk</th>
+      </tr></thead>
+      <tbody id="rows"></tbody>
+    </table>
+    <p id="count" class="count"></p>
+  </section>
+  <section id="detail" aria-label="Protocol detail"></section>
+  <section id="live" aria-label="Live tokens"></section>
+  <section id="whynot" aria-label="Why some protocols are not on the board"></section>
+  <section id="method" aria-label="Methodology"></section>
+</main>
+<footer class="wrap">
+  <p>Data: DefiLlama snapshot frozen 14 Nov 2026 (758 protocols, floor $50M). This page uses no network. Implied values are this radar's model, not a prediction of a launch, a price, or a date. Farm steps are a starting point — verify every step on the protocol itself before moving funds.</p>
+</footer>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

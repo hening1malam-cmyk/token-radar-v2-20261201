@@ -1,0 +1,59 @@
+:root{
+  --paper:#f7f5ef; --card:#fffdf8; --ink:#1b2436; --mut:#5c6675;
+  --line:#e3ddcf; --amber:#b7791f; --amber-bg:#fdf3d7;
+  --low:#15803d; --low-bg:#dcfce7; --mod:#b45309; --mod-bg:#ffedd5; --high:#b91c1c; --high-bg:#fee2e2;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+.top{background:#1b2436;color:#f7f5ef;padding:34px 0 28px}
+.kicker{margin:0 0 8px;color:#e8c87a;letter-spacing:.14em;font-size:12px;font-weight:700}
+.top h1{margin:0 0 10px;font-size:30px;line-height:1.2;max-width:760px}
+.sub{margin:0;color:#c9d2de;max-width:760px}
+.stats{display:grid;grid-template-columns:repeat(6,1fr);gap:10px;margin:22px 0 14px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px}
+.stat b{display:block;font-size:22px;line-height:1.1}
+.stat span{color:var(--mut);font-size:12px}
+.controls{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}
+.controls input[type=search],.controls select{padding:9px 11px;border:1px solid var(--line);border-radius:8px;background:#fff;font:inherit}
+.controls input[type=search]{flex:1 1 220px}
+.chk{display:flex;align-items:center;gap:6px;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:8px 11px;font-size:13px}
+table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+th,td{padding:9px 10px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+thead th{background:#f1ede1;font-size:12px;text-transform:uppercase;letter-spacing:.05em;color:var(--mut)}
+tbody tr{cursor:pointer}
+tbody tr:hover{background:#faf6ea}
+.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.name{font-weight:650}
+.slug{color:var(--mut);font-size:12px}
+.tag{display:inline-block;font-size:11px;font-weight:700;border-radius:20px;padding:2px 8px;margin-left:6px}
+.tag.wl{background:var(--amber-bg);color:var(--amber)}
+.tag.vm{background:var(--high-bg);color:var(--high)}
+.risk{display:inline-block;font-size:12px;font-weight:700;border-radius:6px;padding:2px 8px}
+.risk.low{background:var(--low-bg);color:var(--low)}
+.risk.mod{background:var(--mod-bg);color:var(--mod)}
+.risk.high{background:var(--high-bg);color:var(--high)}
+.count{color:var(--mut);font-size:13px}
+section.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px 22px;margin:22px 0}
+section.card h2{margin:0 0 4px;font-size:20px}
+section.card h3{margin:18px 0 6px;font-size:15px}
+section.card p{margin:6px 0}
+.mono{font-variant-numeric:tabular-nums}
+.formula{background:#f1ede1;border-radius:8px;padding:12px 14px;font-size:14px}
+.formula b{font-size:17px}
+.kv{display:grid;grid-template-columns:170px 1fr;gap:4px 12px;margin:10px 0}
+.kv dt{color:var(--mut)}
+.kv dd{margin:0}
+.steps{margin:8px 0 0;padding-left:20px}
+.steps li{margin:8px 0}
+.small{color:var(--mut);font-size:13px}
+table.mini th,table.mini td{padding:7px 9px}
+@media (max-width:760px){.stats{grid-template-columns:repeat(3,1fr)}.top h1{font-size:23px}}
+/* Detail view is also a screenshot view (1440x900): compact the header so
+   the formula, the risk box and all six farm steps fit in one viewport. */
+body.detail-mode .top{padding:16px 0 12px}
+body.detail-mode .top h1{font-size:20px;margin-bottom:6px}
+body.detail-mode .top .sub{display:none}
+body.detail-mode #detail .card{padding:14px 22px;margin-top:14px}
+body.detail-mode #detail .steps li{margin:5px 0}
+body.detail-mode #detail .kv{gap:2px 12px;margin:6px 0}
